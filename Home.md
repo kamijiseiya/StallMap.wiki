@@ -1,1 +1,1 @@
-Welcome to the StallMap wiki!
+登録したユーザーが近くの屋台を追跡するアプリ
